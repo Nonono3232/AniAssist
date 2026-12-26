@@ -1,0 +1,5 @@
+{"_note":"SAMPLE values. An agronomist must verify against soil test and local PhilRice/DA advice.",
+ "rice_transplanted":[
+  {"day":0,"product":"14-14-14","kgHa":214,"method":"Basal"},
+  {"day":21,"product":"Urea 46-0-0","kgHa":65,"method":"Side-dress / topdress"},
+  {"day":42,"product":"Urea 46-0-0","kgHa":65,"method":"Topdress"}]}
