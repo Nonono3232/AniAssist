@@ -12,6 +12,7 @@ jobs:
       - name: Unzip at build
         run: |
           shopt -s nullglob
+          mkdir -p _src
           for z in *.zip; do unzip -oq "$z" -d "_src/${z%.zip}"; done
           find . -name 'settings.gradle*' -printf '%h\n' > projects.txt
           cat projects.txt
